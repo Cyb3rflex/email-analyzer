@@ -126,6 +126,8 @@ class PhishingAnalyzer:
 
 if __name__ == "__main__":
     import sys
+import utils.transport
+import utils.session
     if len(sys.argv) < 2:
         print("Usage: python analyzer.py <path_to_email.eml>")
     else:
